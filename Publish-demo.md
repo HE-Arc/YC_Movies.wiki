@@ -21,7 +21,7 @@ with wget64.exe in same folder :
 > wget64.exe wget --limit-rate=200k --no-clobber --convert-links --random-wait -r -p -E -e robots=off -U mozilla -P site localhost:3000
 
 ### move files
- take the files in the folder > site/localhost+3000/ and move them into your branch `gh_pages`
+ take the files in the folder `/site/localhost+3000/` and move them into your branch `gh_pages`
 
 ### git and see
 commit, push see demo result at : https://he-arc.github.io/YC_Movies/
