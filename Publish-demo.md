@@ -1,6 +1,7 @@
 # How to publish a demo website 
 
-## 
+## Process
+
 0. (1st time you do this) if you don't have a branch called gh-pages yet, create it and clean it : 
 git checkout --orphan gh-pages
 git rm -rf .
