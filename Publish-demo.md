@@ -13,7 +13,8 @@
 
 (if you use Windows) download wget64.exe version 1.19.1 here : https://eternallybored.org/misc/wget/
 
-### start website in local (rails s)
+### start website in local
+> rails s
 
 ### run following command
 with wget64.exe in same folder :
