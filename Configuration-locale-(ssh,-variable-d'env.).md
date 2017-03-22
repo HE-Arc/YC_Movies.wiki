@@ -19,3 +19,10 @@ export USERNAME='matthieu'
 export GROUPNAME=...
 ```
 
+
+# Sources
+
+* [config ssh](https://www.cyberciti.biz/faq/create-ssh-config-file-on-linux-unix/)
+* [env. var.](http://stackoverflow.com/questions/34169721/set-an-environment-variable-in-git-bash)
+* [env. var.](https://superuser.com/questions/602872/how-do-i-modify-my-git-bash-profile-in-windows)
+
