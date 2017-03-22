@@ -10,7 +10,7 @@ Host server_srvz
   IdentityFile C:\...\id_rsa
 ```
 
-# Variable d'environnement dans gitbash 
+# Variables d'environnement dans gitbash 
 Pour ajouter de manière permanente des variable d'environnement dans gitbash : 
 1. Dans gitbash, aller dans dossier 'home' et créer ou modifier le fichier `.bashrc`
 1. Ajouter des exports, exemple : 
