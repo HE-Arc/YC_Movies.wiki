@@ -10,14 +10,28 @@ Host server_srvz
   IdentityFile C:\...\id_rsa
 ```
 
-# Variables d'environnement dans gitbash 
-Pour ajouter de manière permanente des variable d'environnement dans gitbash : 
+# Variables d'environnement 
+ ajouter de manière permanente des variable d'environnement : 
+## En local, (env. de dév.) avec gitbash
+
 1. Dans gitbash, aller dans dossier 'home' et créer ou modifier le fichier `.bashrc`
 1. Ajouter des exports, exemple : 
 ```
 export USERNAME='matthieu'
 export GROUPNAME=...
 ```
+
+## Sur srvz (env. de prod.)
+
+Les variables d'environnement  de puma se trouvent dans /etc/container_environnement/
+Il s'agit d'un fichier par variable. Créer un fichier pour chaque nouvelle variable et simplement mettre le contenu de la variable dans le fichier. Exemple : 
+```
+sudo touch RECAPTCHA_SITE_KEY
+sudo nano 
+etc ...
+```
+
+
 
 
 # Sources
