@@ -23,8 +23,8 @@ export GROUPNAME=...
 
 ## Sur srvz (env. de prod.)
 
-Les variables d'environnement  de puma se trouvent dans /etc/container_environnement/
-Il s'agit d'un fichier par variable. Créer un fichier pour chaque nouvelle variable et simplement mettre le contenu de la variable dans le fichier. Exemple : 
+Les variables d'environnement  de puma se trouvent dans `/etc/container_environnement/`.
+Il s'agit d'un fichier par variable. Créez un fichier pour chaque nouvelle variable et simplement mettre le contenu de la variable dans le fichier. Exemple : 
 ```
 sudo touch RECAPTCHA_SITE_KEY
 sudo nano 
