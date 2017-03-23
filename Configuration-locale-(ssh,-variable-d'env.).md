@@ -39,5 +39,5 @@ etc ...
 * [config ssh](https://www.cyberciti.biz/faq/create-ssh-config-file-on-linux-unix/)
 * [env. var. gitbash 1](http://stackoverflow.com/questions/34169721/set-an-environment-variable-in-git-bash)
 * [env. var. gitbash 2](https://superuser.com/questions/602872/how-do-i-modify-my-git-bash-profile-in-windows)
-* [env. var. srvz](#7)
+* env. var. srvz : #7
 
