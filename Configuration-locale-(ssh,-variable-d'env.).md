@@ -28,9 +28,8 @@ Il s'agit d'un fichier par variable. Créez un fichier pour chaque nouvelle vari
 ```
 sudo touch RECAPTCHA_SITE_KEY
 sudo nano 
-etc ...
 ```
-
+etc ...
 
 
 
